@@ -13,6 +13,11 @@ class Role extends Model
 
     protected $fillable = ['name', 'slug'];
 
+    protected $casts = [
+        'created_at' => 'datetime',
+        'updated_at' => 'datetime',
+    ];
+
     public function users(): BelongsToMany
     {
         return $this->belongsToMany(User::class);

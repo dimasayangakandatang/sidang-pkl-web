@@ -35,6 +35,7 @@ class CreateRoleUserAndPermissionRoleTables extends Migration
      */
     public function down()
     {
-        Schema::dropIfExists('role_user_and_permission_role_tables');
+        Schema::dropIfExists('role_user');
+        Schema::dropIfExists('permission_role');
     }
 }

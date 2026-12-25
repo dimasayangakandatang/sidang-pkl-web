@@ -3,6 +3,7 @@
 namespace App\Providers;
 
 use Illuminate\Support\ServiceProvider;
+use Illuminate\Support\Facades\Hash;
 
 class AppServiceProvider extends ServiceProvider
 {
@@ -23,7 +24,9 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot()
     {
-        \Illuminate\Support\Facades\Hash::extend('sha256', function () {
+        // Keep SHA256 hasher for backward compatibility with existing passwords
+        // New passwords will use bcrypt (default)
+        Hash::extend('sha256', function () {
             return new \App\Extensions\Sha256Hasher;
         });
     }

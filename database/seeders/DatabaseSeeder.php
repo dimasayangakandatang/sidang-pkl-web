@@ -3,6 +3,7 @@
 namespace Database\Seeders;
 
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\Hash;
 
 class DatabaseSeeder extends Seeder
 {
@@ -21,6 +22,7 @@ class DatabaseSeeder extends Seeder
             ['email' => 'admin@erte.com'],
             [
                 'name' => 'Admin RT',
+                'password' => Hash::make('password'),
             ]
         );
 

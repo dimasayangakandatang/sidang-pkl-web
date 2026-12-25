@@ -13,11 +13,8 @@ class CreatePasswordResetsTable extends Migration
      */
     public function up()
     {
-        Schema::create('password_resets', function (Blueprint $table) {
-            $table->string('email')->index();
-            $table->string('token');
-            $table->timestamp('created_at')->nullable();
-        });
+        // Deprecated: Use password_reset_tokens table instead (Laravel 13+)
+        // This migration is kept for reference only
     }
 
     /**
