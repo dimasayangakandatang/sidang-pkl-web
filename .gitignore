@@ -1,0 +1,38 @@
+﻿/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+.env
+.env.backup
+.phpunit.result.cache
+docker-compose.override.yml
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+/.idea
+/.vscode
+# Local environment and secrets
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Database dumps and backups
+*.sql
+*.sql.gz
+*.dump
+*.sqlite
+*.sqlite3
+
+# Local backups
+*.bak
+*.backup
+*.old
+# Temporary test outputs
+test_output*.txt
+
+# Local helper scripts
+/create_admin.php
+/create_database.php
